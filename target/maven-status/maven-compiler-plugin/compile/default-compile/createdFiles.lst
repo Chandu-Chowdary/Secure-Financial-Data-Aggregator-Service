@@ -1,1 +1,9 @@
+com/securefinancial/data_aggregator/processor/SimpleDataProcessor.class
+com/securefinancial/data_aggregator/exception/FinancialDataException.class
+com/securefinancial/data_aggregator/processor/DataProcessor.class
+com/securefinancial/data_aggregator/api/ApiClient.class
 com/securefinancial/data_aggregator/App.class
+com/securefinancial/data_aggregator/service/FinancialDataService.class
+com/securefinancial/data_aggregator/security/EncryptionUtil.class
+com/securefinancial/data_aggregator/model/FinancialRecord.class
+com/securefinancial/data_aggregator/api/ThirdPartyApiClient.class
